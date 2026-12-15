@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez notre sélection de smartphones.">
+  <title>La Toile — Boutique de smartphones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container flex align-center space-between">
+      <a class="brand-logo" href="" aria-label="La Toile, accueil">la toile<span>.</span></a>
+      <nav aria-label="Navigation principale">
+        <ul class="main-menu flex align-center">
+          <li><a href="">Accueil</a></li>
+          <li><a href="">Nos smartphones</a></li>
+          <li><a href="">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">La sélection La Toile</p>
+        <h1>Trouvez votre prochain smartphone</h1>
+        <p>Explorez notre sélection et trouvez le téléphone qui vous correspond.</p>
+      </div>
+    </section>
+
+    <section class="catalog container" id="produits" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <p class="eyebrow">Notre catalogue</p>
+        <h2 id="catalog-title">Les smartphones</h2>
+      </div>
+
+      <section class="controls hidden" aria-label="Filtres et recherche des produits">
+        <div class="control-group">
+          <label for="sort-products">Trier les produits</label>
+          <select id="sort-products" name="sort">
+            <option value="">Choisir un ordre</option>
+            <option value="price-ascending">Prix croissant</option>
+            <option value="price-descending">Prix décroissant</option>
+            <option value="rating-ascending">Note croissante</option>
+            <option value="rating-descending">Note décroissante</option>
+            <option value="alphabetical">Ordre alphabétique</option>
+          </select>
+        </div>
+
+        <fieldset class="control-group brand-filter">
+          <legend>Filtrer par marque</legend>
+          <div class="brand-options flex flex-wrap">
+            <label><input type="radio" name="brand" value="Samsung"> Samsung</label>
+            <label><input type="radio" name="brand" value="Apple"> Apple</label>
+            <label><input type="radio" name="brand" value="Vivo"> Vivo</label>
+            <label><input type="radio" name="brand" value="Oppo"> Oppo</label>
+            <label><input type="radio" name="brand" value="Realme"> Realme</label>
+          </div>
+        </fieldset>
+
+        <div class="control-group">
+          <label for="max-price">Prix maximum <span class="control-hint">(1 100 €)</span></label>
+          <input id="max-price" name="max-price" type="range" min="0" max="1100" value="1100">
+        </div>
+
+        <div class="control-group search-group">
+          <label for="search-products">Rechercher un produit</label>
+          <div class="search-fields flex">
+            <input id="search-products" name="search" type="search" placeholder="Ex. iPhone">
+            <button class="button button-primary" type="button">Rechercher</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="productsContainer" class="products flex flex-wrap" aria-label="Liste des smartphones">
+        <!-- Les cartes produits seront ajoutées ici par JavaScript -->
+
+        <!-- Exemple final carte produit à intégrer avec JS -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="data/smartphones/media/iphone-5s/thumbnail.webp" alt="iPhone 5s, vue de face">
+            <div class="favorite-button-wrapper hidden">
+              <button class="favorite-button" type="button" aria-label="Ajouter iPhone 5s aux favoris">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                <i class="fa-solid fa-heart hidden" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-brand">Apple</p>
+            <h3>iPhone 5s</h3>
+            <p class="product-description">L’iPhone 5s est un smartphone classique, réputé pour son format compact et ses fonctionnalités avancées à sa sortie. Bien qu’il s’agisse d’un modèle ancien, il offre toujours une expérience utilisateur fiable.</p>
+            <div class="product-meta flex align-center space-between">
+              <span class="product-rating"><i class="fa-solid fa-star" aria-hidden="true"></i> 2,83</span>
+              <span class="product-stock">25 en stock</span>
+            </div>
+            <p class="product-price">199,99 €</p>
+          </div>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-content flex flex-wrap space-between">
+      <section class="footer-section">
+        <a class="brand-logo footer-logo" href="#accueil">la toile<span>.</span></a>
+        <p>La technologie qui vous ressemble.</p>
+        <h2>Suivez-nous</h2>
+        <ul class="social-links flex">
+          <li><a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.facebook.com/" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.tiktok.com/" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a></li>
+        </ul>
+      </section>
+
+      <section class="footer-section contact-section">
+        <h2>Contactez-nous</h2>
+        <form class="contact-form">
+          <label for="contact-name">Votre nom</label>
+          <input id="contact-name" name="name" type="text" placeholder="Nom" autocomplete="name">
+          <label for="contact-email">Votre adresse e-mail</label>
+          <input id="contact-email" name="email" type="email" placeholder="nom@exemple.fr" autocomplete="email">
+          <label for="contact-message">Votre message</label>
+          <textarea id="contact-message" name="message" rows="3" placeholder="Comment pouvons-nous vous aider ?"></textarea>
+          <button class="button button-light" type="button">Envoyer</button>
+        </form>
+      </section>
+    </div>
+    <p class="copyright">© La Toile</p>
+  </footer>
+</body>
+</html>

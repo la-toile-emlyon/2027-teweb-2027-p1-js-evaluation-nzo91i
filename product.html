@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez l’iPhone 5s Apple dans la boutique La Toile.">
+  <title>iPhone 5s — La Toile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="product.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container flex align-center space-between">
+      <a class="brand-logo" href="index.html" aria-label="La Toile, accueil">la toile<span>.</span></a>
+      <nav aria-label="Navigation principale">
+        <ul class="main-menu flex align-center">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#produits">Nos smartphones</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="product-page container">
+    <nav class="product-breadcrumb" aria-label="Fil d’Ariane">
+      <ol>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#produits">Smartphones</a></li>
+        <li aria-current="page">iPhone 5s</li>
+      </ol>
+    </nav>
+
+    <article class="product-layout" aria-labelledby="product-title">
+      <section class="product-gallery" aria-label="Images du produit">
+        <div class="product-main-image">
+          <img src="data/smartphones/media/iphone-5s/1.webp" alt="iPhone 5s, vue principale">
+        </div>
+        <div class="product-thumbnails" aria-label="Autres vues du produit">
+          <img src="data/smartphones/media/iphone-5s/1.webp" alt="iPhone 5s, vue 1">
+          <img src="data/smartphones/media/iphone-5s/2.webp" alt="iPhone 5s, vue 2">
+          <img src="data/smartphones/media/iphone-5s/3.webp" alt="iPhone 5s, vue 3">
+        </div>
+      </section>
+
+      <section class="product-summary">
+        <p class="product-brand">Apple</p>
+        <h1 id="product-title">iPhone 5s</h1>
+
+        <div class="product-rating" aria-label="Note : 2,83 sur 5">
+          <span class="rating-stars" aria-hidden="true">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+            <i class="fa-regular fa-star"></i>
+          </span>
+          <span>2,83 / 5</span>
+        </div>
+
+        <p class="product-price">199,99&nbsp;€</p>
+        <p class="product-availability"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> En stock — 25 disponibles</p>
+        <p class="product-short-description">L’iPhone 5s est un smartphone classique, réputé pour son format compact et ses fonctionnalités avancées à sa sortie. Bien qu’il s’agisse d’un modèle ancien, il offre toujours une expérience utilisateur fiable.</p>
+
+        <div class="product-purchase">
+          <div class="product-quantity">
+            <label for="quantity">Quantité</label>
+            <input id="quantity" name="quantity" type="number" min="1" max="25" value="1">
+          </div>
+          <button class="button button-primary product-add-button" type="button">
+            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+            Ajouter au panier
+          </button>
+        </div>
+        <p class="product-reference">Référence produit : 121</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-content flex flex-wrap space-between">
+      <section class="footer-section">
+        <a class="brand-logo footer-logo" href="index.html">la toile<span>.</span></a>
+        <p>La technologie qui vous ressemble.</p>
+      </section>
+      <section class="footer-section">
+        <h2>Besoin d’aide ?</h2>
+        <p><a href="index.html#contact">Contactez notre équipe</a></p>
+      </section>
+    </div>
+    <p class="copyright">© La Toile</p>
+  </footer>
+</body>
+</html>

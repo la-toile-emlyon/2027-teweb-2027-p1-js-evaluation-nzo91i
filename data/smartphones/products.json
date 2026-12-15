@@ -1,0 +1,262 @@
+{
+  "products": [
+    {
+      "id": 121,
+      "title": "iPhone 5s",
+      "description": "L’iPhone 5s est un smartphone classique, réputé pour son format compact et ses fonctionnalités avancées à sa sortie. Bien qu’il s’agisse d’un modèle ancien, il offre toujours une expérience utilisateur fiable.",
+      "category": "smartphones",
+      "price": 199.99,
+      "rating": 2.83,
+      "stock": 25,
+      "brand": "Apple",
+      "images": [
+        "data/smartphones/media/iphone-5s/1.webp",
+        "data/smartphones/media/iphone-5s/2.webp",
+        "data/smartphones/media/iphone-5s/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/iphone-5s/thumbnail.webp"
+    },
+    {
+      "id": 122,
+      "title": "iPhone 6",
+      "description": "L’iPhone 6 est un smartphone élégant et performant, doté d’un écran plus grand et de meilleures performances. Il a introduit de nouvelles fonctionnalités et un nouveau design, ce qui en a fait un modèle populaire à son époque.",
+      "category": "smartphones",
+      "price": 299.99,
+      "rating": 3.41,
+      "stock": 60,
+      "brand": "Apple",
+      "images": [
+        "data/smartphones/media/iphone-6/1.webp",
+        "data/smartphones/media/iphone-6/2.webp",
+        "data/smartphones/media/iphone-6/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/iphone-6/thumbnail.webp"
+    },
+    {
+      "id": 123,
+      "title": "iPhone 13 Pro",
+      "description": "L’iPhone 13 Pro est un smartphone de pointe équipé d’un puissant système photo, d’une puce performante et d’un superbe écran. Il propose des fonctionnalités avancées aux utilisateurs exigeant une technologie haut de gamme.",
+      "category": "smartphones",
+      "price": 1099.99,
+      "rating": 4.12,
+      "stock": 56,
+      "brand": "Apple",
+      "images": [
+        "data/smartphones/media/iphone-13-pro/1.webp",
+        "data/smartphones/media/iphone-13-pro/2.webp",
+        "data/smartphones/media/iphone-13-pro/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/iphone-13-pro/thumbnail.webp"
+    },
+    {
+      "id": 124,
+      "title": "iPhone X",
+      "description": "L’iPhone X est un smartphone haut de gamme doté d’un écran OLED bord à bord, de la reconnaissance faciale Face ID et de performances remarquables. Il marque une étape importante dans le design et l’innovation de l’iPhone.",
+      "category": "smartphones",
+      "price": 899.99,
+      "rating": 2.51,
+      "stock": 37,
+      "brand": "Apple",
+      "images": [
+        "data/smartphones/media/iphone-x/1.webp",
+        "data/smartphones/media/iphone-x/2.webp",
+        "data/smartphones/media/iphone-x/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/iphone-x/thumbnail.webp"
+    },
+    {
+      "id": 125,
+      "title": "Oppo A57",
+      "description": "L’Oppo A57 est un smartphone de milieu de gamme réputé pour son design élégant et ses fonctionnalités performantes. Il allie performances et prix abordable, ce qui en fait un modèle populaire.",
+      "category": "smartphones",
+      "price": 249.99,
+      "rating": 3.94,
+      "stock": 19,
+      "brand": "Oppo",
+      "images": [
+        "data/smartphones/media/oppo-a57/1.webp",
+        "data/smartphones/media/oppo-a57/2.webp",
+        "data/smartphones/media/oppo-a57/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/oppo-a57/thumbnail.webp"
+    },
+    {
+      "id": 126,
+      "title": "Oppo F19 Pro Plus",
+      "description": "L’Oppo F19 Pro Plus est un smartphone riche en fonctionnalités, conçu notamment pour la photographie. Il offre des fonctions photo avancées et de hautes performances pour une expérience haut de gamme.",
+      "category": "smartphones",
+      "price": 399.99,
+      "rating": 3.51,
+      "stock": 78,
+      "brand": "Oppo",
+      "images": [
+        "data/smartphones/media/oppo-f19-pro-plus/1.webp",
+        "data/smartphones/media/oppo-f19-pro-plus/2.webp",
+        "data/smartphones/media/oppo-f19-pro-plus/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/oppo-f19-pro-plus/thumbnail.webp"
+    },
+    {
+      "id": 127,
+      "title": "Oppo K1",
+      "description": "La gamme Oppo K1 propose des smartphones aux fonctionnalités et caractéristiques variées. Réputée pour son design élégant et ses performances fiables, elle répond à des besoins divers.",
+      "category": "smartphones",
+      "price": 299.99,
+      "rating": 4.25,
+      "stock": 55,
+      "brand": "Oppo",
+      "images": [
+        "data/smartphones/media/oppo-k1/1.webp",
+        "data/smartphones/media/oppo-k1/2.webp",
+        "data/smartphones/media/oppo-k1/3.webp",
+        "data/smartphones/media/oppo-k1/4.webp"
+      ],
+      "thumbnail": "data/smartphones/media/oppo-k1/thumbnail.webp"
+    },
+    {
+      "id": 128,
+      "title": "Realme C35",
+      "description": "Le Realme C35 est un smartphone abordable qui privilégie les fonctions essentielles au quotidien. Il offre des performances fiables et une utilisation intuitive.",
+      "category": "smartphones",
+      "price": 149.99,
+      "rating": 4.2,
+      "stock": 48,
+      "brand": "Realme",
+      "images": [
+        "data/smartphones/media/realme-c35/1.webp",
+        "data/smartphones/media/realme-c35/2.webp",
+        "data/smartphones/media/realme-c35/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/realme-c35/thumbnail.webp"
+    },
+    {
+      "id": 129,
+      "title": "Realme X",
+      "description": "Le Realme X est un smartphone de milieu de gamme réputé pour son design élégant et son écran impressionnant. Il offre un bon équilibre entre performances et capacités photo aux utilisateurs en quête d’un appareil de qualité.",
+      "category": "smartphones",
+      "price": 299.99,
+      "rating": 3.7,
+      "stock": 12,
+      "brand": "Realme",
+      "images": [
+        "data/smartphones/media/realme-x/1.webp",
+        "data/smartphones/media/realme-x/2.webp",
+        "data/smartphones/media/realme-x/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/realme-x/thumbnail.webp"
+    },
+    {
+      "id": 130,
+      "title": "Realme XT",
+      "description": "Le Realme XT est un smartphone riche en fonctionnalités, axé sur la photographie. Il est équipé de capteurs photo avancés qui produisent des photos et des vidéos de haute qualité, pour les passionnés de photographie.",
+      "category": "smartphones",
+      "price": 349.99,
+      "rating": 4.58,
+      "stock": 80,
+      "brand": "Realme",
+      "images": [
+        "data/smartphones/media/realme-xt/1.webp",
+        "data/smartphones/media/realme-xt/2.webp",
+        "data/smartphones/media/realme-xt/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/realme-xt/thumbnail.webp"
+    },
+    {
+      "id": 131,
+      "title": "Samsung Galaxy S7",
+      "description": "Le Samsung Galaxy S7 est un smartphone haut de gamme réputé pour son design élégant et ses fonctionnalités avancées. Il est doté d’un écran haute résolution, d’un appareil photo performant et de solides performances.",
+      "category": "smartphones",
+      "price": 299.99,
+      "rating": 3.3,
+      "stock": 67,
+      "brand": "Samsung",
+      "images": [
+        "data/smartphones/media/samsung-galaxy-s7/1.webp",
+        "data/smartphones/media/samsung-galaxy-s7/2.webp",
+        "data/smartphones/media/samsung-galaxy-s7/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/samsung-galaxy-s7/thumbnail.webp"
+    },
+    {
+      "id": 132,
+      "title": "Samsung Galaxy S8",
+      "description": "Le Samsung Galaxy S8 est un smartphone haut de gamme doté d’un écran Infinity Display offrant une expérience visuelle remarquable. Il propose des fonctions photo avancées et une technologie de pointe.",
+      "category": "smartphones",
+      "price": 499.99,
+      "rating": 4.4,
+      "stock": 0,
+      "brand": "Samsung",
+      "images": [
+        "data/smartphones/media/samsung-galaxy-s8/1.webp",
+        "data/smartphones/media/samsung-galaxy-s8/2.webp",
+        "data/smartphones/media/samsung-galaxy-s8/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/samsung-galaxy-s8/thumbnail.webp"
+    },
+    {
+      "id": 133,
+      "title": "Samsung Galaxy S10",
+      "description": "Le Samsung Galaxy S10 est un appareil haut de gamme doté d’un écran Dynamic AMOLED, d’un système photo polyvalent et de performances élevées. Il incarne l’innovation et l’excellence dans le domaine des smartphones.",
+      "category": "smartphones",
+      "price": 699.99,
+      "rating": 3.06,
+      "stock": 19,
+      "brand": "Samsung",
+      "images": [
+        "data/smartphones/media/samsung-galaxy-s10/1.webp",
+        "data/smartphones/media/samsung-galaxy-s10/2.webp",
+        "data/smartphones/media/samsung-galaxy-s10/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/samsung-galaxy-s10/thumbnail.webp"
+    },
+    {
+      "id": 134,
+      "title": "Vivo S1",
+      "description": "Le Vivo S1 est un smartphone élégant de milieu de gamme qui allie design et performances. Il est doté d’un écran lumineux, d’un système photo performant et de fonctions fiables.",
+      "category": "smartphones",
+      "price": 249.99,
+      "rating": 3.5,
+      "stock": 50,
+      "brand": "Vivo",
+      "images": [
+        "data/smartphones/media/vivo-s1/1.webp",
+        "data/smartphones/media/vivo-s1/2.webp",
+        "data/smartphones/media/vivo-s1/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/vivo-s1/thumbnail.webp"
+    },
+    {
+      "id": 135,
+      "title": "Vivo V9",
+      "description": "Le Vivo V9 est un smartphone réputé pour son design élégant et sa capacité à réaliser des selfies de haute qualité. Il est doté d’un écran avec encoche, d’un double appareil photo et d’un design moderne.",
+      "category": "smartphones",
+      "price": 299.99,
+      "rating": 3.6,
+      "stock": 82,
+      "brand": "Vivo",
+      "images": [
+        "data/smartphones/media/vivo-v9/1.webp",
+        "data/smartphones/media/vivo-v9/2.webp",
+        "data/smartphones/media/vivo-v9/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/vivo-v9/thumbnail.webp"
+    },
+    {
+      "id": 136,
+      "title": "Vivo X21",
+      "description": "Le Vivo X21 est un smartphone haut de gamme axé sur les technologies de pointe. Il est doté d’un lecteur d’empreintes intégré à l’écran, d’un écran haute résolution et de fonctions photo avancées.",
+      "category": "smartphones",
+      "price": 499.99,
+      "rating": 4.26,
+      "stock": 7,
+      "brand": "Vivo",
+      "images": [
+        "data/smartphones/media/vivo-x21/1.webp",
+        "data/smartphones/media/vivo-x21/2.webp",
+        "data/smartphones/media/vivo-x21/3.webp"
+      ],
+      "thumbnail": "data/smartphones/media/vivo-x21/thumbnail.webp"
+    }
+  ],
+  "total": 16
+}
