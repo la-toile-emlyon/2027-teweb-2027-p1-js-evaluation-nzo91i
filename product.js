@@ -26,7 +26,7 @@ fetch(`data/${folderName}/products.json`).then(res => res.json()).then(data => {
   `;
 });
 (() => {
-  const PAGE_PRODUIT = "produit.html"; // mettez le vrai nom de votre page produit
+  const PAGE_PRODUIT = "produit.html"; 
 
   fetch("data/smartphones/products.json")
     .then(res => res.json())
