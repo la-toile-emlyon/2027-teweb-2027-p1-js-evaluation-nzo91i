@@ -226,7 +226,8 @@ h3 {
   border: 1px solid var(--border);
   border-radius: var(--large-radius);
   box-shadow: 0 6px 18px #20243a14;
-}
+  position: relative;}
+
 
 .product-image {
   position: relative;
@@ -236,9 +237,11 @@ h3 {
 
 .product-image img {
   width: 100%;
-  height: 240px;
-  object-fit: cover;
-  border-radius: var(--large-radius) var(--large-radius) 12px 4px;
+  height: 260px;
+  object-fit: contain;
+  object-position: center;
+  padding: 12px;
+  background: #f1f2f6;
 }
 
 .favorite-button {
@@ -254,6 +257,7 @@ h3 {
   background: var(--surface);
   border: 0;
   border-radius: 50%;
+   z-index: 2;
 }
 
 .product-card.is-favorite .favorite-button-wrapper {
