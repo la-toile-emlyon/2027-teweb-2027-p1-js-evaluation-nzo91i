@@ -5,18 +5,15 @@ let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
 const container = document.querySelector("#productsContainer");
 const controls = document.querySelector(".controls");
 
-// Trouve le bon chemin d'une image
 function imagePath(src) {
   if (src.startsWith("http") || src.startsWith("data/")) return src;
   return `data/${folderName}/${src.replace(/^\.?\//, "")}`;
 }
 
-// 199.99 devient "199,99 €"
 function formatPrice(price) {
   return price.toLocaleString("fr-FR", { style: "currency", currency: "EUR" });
 }
 
-// Fabrique le HTML d'une carte
 function createProductCard(product) {
   const favoriteClass = favorites.includes(product.id) ? "is-favorite" : "";
   const link = `product.html?id=${product.id}`;
@@ -50,7 +47,6 @@ function createProductCard(product) {
   `;
 }
 
-// Affiche une liste de produits
 function displayProducts(list) {
   if (list.length === 0) {
     container.innerHTML = "<p>Aucun produit trouvé.</p>";
@@ -59,7 +55,6 @@ function displayProducts(list) {
   }
 }
 
-// Clic sur un cœur
 container.addEventListener("click", (event) => {
   const button = event.target.closest(".favorite-button");
   if (!button) return;
@@ -77,7 +72,6 @@ container.addEventListener("click", (event) => {
   console.log("Mes favoris :", favorites);
 });
 
-// Crée la barre de tri et de filtres
 function createControls() {
   const brands = [...new Set(products.map((p) => p.brand))];
   const highestPrice = Math.ceil(Math.max(...products.map((p) => p.price)));
@@ -122,7 +116,6 @@ function createControls() {
   controls.querySelector("button").addEventListener("click", updateProducts);
 }
 
-// Applique les filtres puis le tri
 function updateProducts() {
   const search = document.querySelector("#search").value.toLowerCase().trim();
   const brand = document.querySelector('input[name="brand"]:checked').value;
@@ -145,7 +138,6 @@ function updateProducts() {
   displayProducts(list);
 }
 
-// Chargement des données
 fetch(`data/${folderName}/products.json`)
   .then((res) => res.json())
   .then((data) => {

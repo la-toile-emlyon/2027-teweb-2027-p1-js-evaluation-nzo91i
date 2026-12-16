@@ -66,14 +66,12 @@ function displayProduct(p) {
     </div>
   `;
 
-  // Clic sur une petite image : elle s'affiche en grand
   document.querySelectorAll(".product-thumbnails img").forEach((thumbnail) => {
     thumbnail.addEventListener("click", () => {
       document.querySelector("#mainImage").src = thumbnail.src;
     });
   });
 
-  // Ajout au panier
   const button = document.querySelector("#addCart");
   button.addEventListener("click", () => {
     const quantity = Number(document.querySelector("#quantity").value);
