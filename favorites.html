@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>La Toile - Mes favoris</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="favorites.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container flex align-center space-between">
+
+      <a class="brand-logo" href="index.html">
+        la toile<span>.</span>
+      </a>
+
+      <nav>
+        <ul class="main-menu flex align-center">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#produits">Nos smartphones</a></li>
+          <li><a href="favorites.html">Mes favoris</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main class="container">
+
+    <section class="favorites-header">
+      <h1>Mes favoris <i class="fa-solid fa-heart"></i></h1>
+      <p>Retrouvez tous les smartphones que vous avez ajoutés à vos favoris.</p>
+    </section>
+
+    <!-- LISTE DES FAVORIS -->
+    <section
+      id="productsContainer"
+      class="products flex flex-wrap"
+      aria-label="Mes smartphones favoris">
+    </section>
+
+  </main>
+
+</body>
+</html>

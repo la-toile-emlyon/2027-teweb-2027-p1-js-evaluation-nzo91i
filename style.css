@@ -216,7 +216,7 @@ h3 {
 
 .button-primary:hover { background: var(--primary-dark); }
 
-/* Cartes produits */
+
 .products { gap: var(--space); }
 
 .product-card {
@@ -278,7 +278,6 @@ h3 {
 .product-rating i { color: var(--secondary); }
 .product-price { margin-top: 8px; font-size: 22px; font-weight: 700; }
 
-/* Pied de page */
 .site-footer {
   padding-top: 48px;
   color: #e9ebf5;
@@ -335,7 +334,6 @@ h3 {
   text-align: center;
 }
 
-/* Téléphones */
 @media (max-width: 640px) {
   .site-header .container {
     align-items: flex-start;
@@ -353,4 +351,25 @@ h3 {
   .product-card { flex-basis: 100%; }
 
   .search-fields { flex-direction: column; }
+}
+
+.price-filter {
+  width: 220px;
+  padding: 5px;
+}
+
+.price-filter label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.price-filter strong {
+  color: #1683ff;
+}
+
+.price-filter input {
+  width: 100%;
+  accent-color: #1683ff;
+  cursor: pointer;
 }
